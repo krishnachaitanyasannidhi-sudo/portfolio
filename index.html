@@ -5,37 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Krishna Chaitanya Sannidhi | Product Manager Portfolio</title>
 <meta name="description" content="Product Manager with 7+ years in product and business analysis, 4+ as PM, building B2B data and workflow platforms for financial markets and PropTech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fafaf7;--card:#fff;--text:#1b1d1c;--muted:#65686a;--line:#e5e3db;--accent:#2f5d50;--on:#fff}
-@media(prefers-color-scheme:dark){:root{--bg:#131518;--card:#1c1f24;--text:#ecebe6;--muted:#9a9d9f;--line:#2d3138;--accent:#6fc2a8;--on:#11201b}}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--accent)}
-nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;z-index:5}
-nav b{margin-right:auto}nav a{text-decoration:none;color:var(--muted);font-size:14px}
-section{max-width:1000px;margin:0 auto;padding:44px 20px}
-h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:8px 0 14px}
-h2{font-size:24px;margin:0 0 6px}.lead{color:var(--muted);margin:0 0 22px}
-.hero{display:grid;grid-template-columns:1fr 230px;gap:32px;align-items:center}
-.badge{display:inline-block;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:3px 12px}
-.avatar{width:230px;height:230px;border-radius:50%;object-fit:cover;background:var(--accent);color:var(--on);display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:700}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:22px 0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
-.big{font-size:26px;font-weight:700;color:var(--accent)}.s{font-size:13px;color:var(--muted)}
-.btn{display:inline-block;padding:10px 18px;border-radius:8px;background:var(--accent);color:var(--on);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
-.btn.o{background:transparent;color:var(--accent);border:1px solid var(--accent)}
-.job{margin-bottom:14px}.job h3{margin:2px 0 2px;font-size:18px}.meta{font-size:13px;color:var(--muted)}
-.job ul{margin:10px 0 0;padding-left:20px}.job li{margin-bottom:5px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
-pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto;font-size:13px;margin:10px 0}
-.chips span{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px 12px;margin:0 6px 6px 0;font-size:14px}
-footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 20px 50px}
-.mail-dialog{width:min(420px,calc(100% - 32px));border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);padding:18px}
-.mail-dialog::backdrop{background:rgba(0,0,0,.55)}
-.mail-options{display:grid;gap:8px;margin-top:14px}
-.mail-options a,.mail-options button{display:block;width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);padding:10px 12px;text-align:left;text-decoration:none;font:600 14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer}
-.dialog-actions{display:flex;justify-content:flex-end;margin-top:12px}
-@media(max-width:700px){.hero{grid-template-columns:1fr}.avatar{width:150px;height:150px;font-size:44px;order:-1}}
+:root{--bg:oklch(16% .024 265);--card:oklch(22% .026 265);--text:oklch(97% .005 260);--muted:oklch(72% .022 258);--line:oklch(32% .026 265);--accent:oklch(55% .21 275);--on:oklch(99% 0 0)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 82% 8%,rgba(112,82,255,.10),transparent 24%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--text)}button,input{font:inherit}::selection{background:rgba(112,82,255,.35)}
+nav{position:sticky;top:0;z-index:20;min-height:72px;padding:12px max(20px,calc((100vw - 1120px)/2));display:flex;gap:22px;flex-wrap:wrap;align-items:center;background:rgba(22,25,39,.88);border-bottom:1px solid rgba(255,255,255,.07);backdrop-filter:blur(16px)}
+nav b{margin-right:auto;font-size:16px;letter-spacing:-.01em}nav a{text-decoration:none;color:var(--muted);font-size:14px;font-weight:500;transition:.2s ease}nav a:hover{color:var(--text)}
+section{max-width:1120px;margin:0 auto;padding:72px 24px}
+h1{font-size:clamp(42px,7vw,78px);line-height:1.02;letter-spacing:-.055em;margin:18px 0 22px;max-width:760px}
+h2{font-size:clamp(32px,5vw,52px);line-height:1.1;letter-spacing:-.04em;margin:0 0 10px}.lead{color:var(--muted);font-size:18px;max-width:760px;margin:0 0 28px}
+.hero{min-height:680px;display:grid;grid-template-columns:minmax(0,1.35fr) 360px;gap:64px;align-items:center;padding-top:56px;padding-bottom:56px}
+.hero>div{position:relative}.badge{display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.12);border-radius:99px;padding:7px 13px;color:#c9ccda;background:rgba(255,255,255,.035);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.avatar{width:360px;height:430px;border-radius:24px;object-fit:cover;object-position:center top;background:var(--card);box-shadow:0 32px 80px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.10)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:-18px 0 18px}
+.card{background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012));border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.10)}
+.stats .card{min-height:128px}.big{font-size:28px;font-weight:750;line-height:1.1;color:var(--text);margin-bottom:10px}.s{font-size:13px;color:var(--muted);line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border:1px solid transparent;border-radius:10px;background:var(--accent);color:var(--on);text-decoration:none;font-weight:700;font-size:14px;margin:0 8px 8px 0;cursor:pointer;box-shadow:0 12px 28px rgba(112,82,255,.18);transition:.2s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.o{background:rgba(255,255,255,.035);color:var(--text);border-color:rgba(255,255,255,.12);box-shadow:none}
+.job{margin-bottom:16px}.job h3{margin:8px 0 4px;font-size:20px;letter-spacing:-.02em}.meta{font-size:12px;color:#aaaec2;text-transform:uppercase;letter-spacing:.055em}
+.job ul{margin:14px 0 0;padding-left:20px}.job li{margin-bottom:8px;color:#d4d6df}.job li::marker{color:var(--accent)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+pre{background:rgba(8,10,18,.72);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:16px;overflow-x:auto;font:13px/1.7 "JetBrains Mono",ui-monospace,monospace;margin:14px 0 0;color:#d9d7ff}
+.chips span{display:inline-block;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);border-radius:99px;padding:6px 12px;margin:0 6px 8px 0;font-size:13px;color:#dfe1ea}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:44px 20px 64px;border-top:1px solid rgba(255,255,255,.07)}
+.mail-dialog{width:min(420px,calc(100% - 32px));border:1px solid rgba(255,255,255,.12);border-radius:16px;background:var(--card);color:var(--text);padding:22px;box-shadow:0 30px 100px rgba(0,0,0,.55)}
+.mail-dialog::backdrop{background:rgba(5,7,12,.72);backdrop-filter:blur(8px)}.mail-options{display:grid;gap:8px;margin-top:16px}
+.mail-options a,.mail-options button{display:block;width:100%;border:1px solid rgba(255,255,255,.09);border-radius:10px;background:rgba(255,255,255,.035);color:var(--text);padding:11px 12px;text-align:left;text-decoration:none;font:600 14px/1.4 Inter,sans-serif;cursor:pointer}
+.mail-options a:hover,.mail-options button:hover{background:rgba(112,82,255,.14);border-color:rgba(112,82,255,.45)}.dialog-actions{display:flex;justify-content:flex-end;margin-top:14px}
+@media(max-width:900px){nav{gap:14px}.hero{grid-template-columns:1fr 260px;gap:36px}.avatar{width:260px;height:330px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){nav{padding:10px 16px}nav b{width:100%;margin:0}nav a{font-size:12px}section{padding:48px 16px}.hero{min-height:auto;grid-template-columns:1fr;gap:32px}.hero>div{order:2}.avatar{width:100%;height:390px;order:1}.stats{grid-template-columns:1fr 1fr;margin:0}.two{grid-template-columns:1fr}.btn{width:100%;margin-right:0}h1{font-size:44px}.lead{font-size:16px}}
 </style>
 </head>
 <body>
