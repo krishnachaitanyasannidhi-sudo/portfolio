@@ -30,6 +30,11 @@ h2{font-size:24px;margin:0 0 6px}.lead{color:var(--muted);margin:0 0 22px}
 pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto;font-size:13px;margin:10px 0}
 .chips span{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px 12px;margin:0 6px 6px 0;font-size:14px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 20px 50px}
+.mail-dialog{width:min(420px,calc(100% - 32px));border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);padding:18px}
+.mail-dialog::backdrop{background:rgba(0,0,0,.55)}
+.mail-options{display:grid;gap:8px;margin-top:14px}
+.mail-options a,.mail-options button{display:block;width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);padding:10px 12px;text-align:left;text-decoration:none;font:600 14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer}
+.dialog-actions{display:flex;justify-content:flex-end;margin-top:12px}
 @media(max-width:700px){.hero{grid-template-columns:1fr}.avatar{width:150px;height:150px;font-size:44px;order:-1}}
 </style>
 </head>
@@ -141,11 +146,37 @@ HAVING MIN(confidence_score) > 0.95;</pre></div>
 <a class="btn" href="https://krishnachaitanyasannidhi-sudo.github.io/find-me-a-better-job/">View live app</a><a class="btn o" href="https://github.com/krishnachaitanyasannidhi-sudo/find-me-a-better-job">View code</a></div></section>
 
 <section id="contact"><h2>Let’s talk</h2><p class="lead">Exploring Product Manager roles in Fintech, PropTech and enterprise data platforms.</p>
-<a class="btn" href="mailto:krishnachaitanya.sannidhi@gmail.com?subject=Portfolio%20contact" aria-label="Email Krishna Chaitanya Sannidhi">Email me: krishnachaitanya.sannidhi@gmail.com</a>
+<button class="btn" id="email-me" type="button" aria-label="Choose how to email Krishna Chaitanya Sannidhi">Email me: krishnachaitanya.sannidhi@gmail.com</button>
 <a class="btn o" href="https://www.linkedin.com/in/krishna-chaitanya-sannidhi">LinkedIn</a>
 <a class="btn o" href="https://github.com/krishnachaitanyasannidhi-sudo">GitHub</a>
 <a class="btn o" href="tel:+918464975925">+91-8464975925</a></section>
 
 <footer><a href="mailto:krishnachaitanya.sannidhi@gmail.com">krishnachaitanya.sannidhi@gmail.com</a><br>Hyderabad, India · © 2026 Krishna Chaitanya Sannidhi</footer>
+
+<dialog class="mail-dialog" id="mail-dialog" aria-labelledby="mail-dialog-title">
+<h3 id="mail-dialog-title" style="margin:0">Send Krishna an email</h3>
+<div class="mail-options">
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=krishnachaitanya.sannidhi@gmail.com" target="_blank" rel="noopener">Open in Gmail</a>
+<a href="https://outlook.office.com/mail/deeplink/compose?to=krishnachaitanya.sannidhi@gmail.com" target="_blank" rel="noopener">Open in Outlook</a>
+<a href="https://compose.mail.yahoo.com/?to=krishnachaitanya.sannidhi@gmail.com" target="_blank" rel="noopener">Open in Yahoo Mail</a>
+<a href="mailto:krishnachaitanya.sannidhi@gmail.com?subject=Portfolio%20contact">Open default email app</a>
+<button type="button" id="copy-email">Copy email address</button>
+</div>
+<div class="dialog-actions"><button class="btn o" type="button" id="close-mail-dialog">Close</button></div>
+</dialog>
+
+<script>
+const emailButton=document.getElementById('email-me');
+const mailDialog=document.getElementById('mail-dialog');
+emailButton.addEventListener('click',()=>mailDialog.showModal());
+document.getElementById('close-mail-dialog').addEventListener('click',()=>mailDialog.close());
+document.getElementById('copy-email').addEventListener('click',async function(){
+  await navigator.clipboard.writeText('krishnachaitanya.sannidhi@gmail.com');
+  this.textContent='Email address copied';
+});
+mailDialog.addEventListener('click',event=>{
+  if(event.target===mailDialog) mailDialog.close();
+});
+</script>
 </body>
 </html>
