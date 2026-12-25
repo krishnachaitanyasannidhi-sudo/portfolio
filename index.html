@@ -27,6 +27,48 @@ if (video && playButton) {
     else video.pause();
   });
 }
+
+const productReferences = [
+  {
+    title: 'S&P Market Intelligence: Proprietary Data Migration',
+    label: "S&P Capital IQ Pro product page",
+    url: 'https://www.spglobal.com/marketintelligence/en/solutions/sp-capital-iq-pro-platform'
+  },
+  {
+    title: 'FusionWorld.ai Command & Control',
+    label: 'FusionWorld.ai',
+    url: 'https://www.fusionworld.ai/'
+  },
+  {
+    title: 'OneSite: CRM, Account Management & Renters Insurance',
+    label: 'RealPage OneSite page',
+    url: 'https://www.realpage.com/property-management-software/onesite'
+  },
+  {
+    title: 'REDCUBE Telecom Operations',
+    label: 'Space World REDCUBE',
+    url: 'https://www.tarantula.net/red-cube-telecom-site-management-software'
+  }
+];
+
+for (const reference of productReferences) {
+  const card = [...document.querySelectorAll('#highlights article')].find(
+    article => article.querySelector('h3')?.textContent.trim() === reference.title
+  );
+  const impact = card?.querySelector('.rounded-r.border-l-2');
+  if (!impact) {
+    console.error(`Could not find the portfolio card for "${reference.title}".`);
+    continue;
+  }
+
+  const link = document.createElement('a');
+  link.href = reference.url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.className = 'mt-3 inline-flex items-center gap-1 text-xs font-semibold text-brand hover:opacity-80';
+  link.textContent = `${reference.label} ↗`;
+  impact.append(link);
+}
 </script>
 </body>
 </html>
