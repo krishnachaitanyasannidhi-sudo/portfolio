@@ -83,6 +83,17 @@ if (toolkitLabel && toolkitDescription) {
 } else {
   console.error('Could not find the Product Toolkit description.');
 }
+
+const gamingHeading = [...document.querySelectorAll('h3')].find(
+  heading => heading.textContent.trim() === 'Tactical Gaming'
+);
+const gamingDescription = gamingHeading?.parentElement?.querySelector('p');
+
+if (gamingDescription) {
+  gamingDescription.textContent = 'Avid competitive gamers on Steam hone split-second strategic judgment under pressure.';
+} else {
+  console.error('Could not find the Tactical Gaming description.');
+}
 </script>
 </body>
 </html>
