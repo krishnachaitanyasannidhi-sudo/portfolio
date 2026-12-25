@@ -69,6 +69,20 @@ for (const reference of productReferences) {
   link.textContent = `${reference.label} ↗`;
   impact.append(link);
 }
+
+const toolkitHeading = [...document.querySelectorAll('h3')].find(
+  heading => heading.textContent.trim() === 'Product Toolkit'
+);
+const productToolkit = toolkitHeading?.parentElement?.querySelector('p');
+const toolkitLabel = productToolkit?.querySelector('span.font-semibold');
+const toolkitDescription = productToolkit?.querySelector('span.text-muted-foreground');
+
+if (toolkitLabel && toolkitDescription) {
+  toolkitLabel.textContent = 'Product Management & Delivery: ';
+  toolkitDescription.textContent = 'End-to-end product lifecycle management, including product roadmapping, product discovery (5W1H framework), PRD development, backlog management and prioritisation using the RICE framework, and documentation of Epics, Features, and User Stories. Leveraging AI-powered tools such as Astra, Claude, and GitHub Copilot to accelerate product documentation, requirements refinement, and discovery. Release planning, stakeholder alignment, UAT coordination, and release readiness.';
+} else {
+  console.error('Could not find the Product Toolkit description.');
+}
 </script>
 </body>
 </html>
